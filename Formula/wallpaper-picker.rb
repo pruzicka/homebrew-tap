@@ -2,8 +2,8 @@ class WallpaperPicker < Formula
   desc "Pick macOS wallpapers from a fanned deck of colour-chip cards"
   homepage "https://github.com/pruzicka/wallpaper-picker"
   url "https://github.com/pruzicka/wallpaper-picker.git",
-      tag:      "v0.4.0",
-      revision: "7a64217b378e15da78e3dcda9695745fa28fffdf"
+      tag:      "v0.4.1",
+      revision: "9b3073361ab002e7fefd89075235613e2028a08c"
   license "GPL-3.0-only"
   head "https://github.com/pruzicka/wallpaper-picker.git", branch: "main"
 
